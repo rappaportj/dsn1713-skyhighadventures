@@ -1,0 +1,113 @@
+:root{
+  --primary-color: #405D84;
+  --accent-color: #9DBFE4;
+}
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #E8F1FF; 
+}
+
+.nav-link { font-weight: 500; transition: color .3s ease }
+.nav-link:hover { color: var(--primary-color) }
+.icon-btn {
+  border: 0; background: transparent; color: #44506b;
+  width: 38px; height: 38px; border-radius: 999px;
+}
+
+.icon-btn:hover { background: #7FAEBB40; color: var(--primary-color) } 
+
+.navbar {
+  background-color: rgba(240, 251, 255, 0.631);
+  backdrop-filter: blur(5px);
+}
+
+
+.btn-primary { background: var(--primary-color); border-color: var(--primary-color) }
+.btn-primary:hover { background: #26364a; border-color: #405D84; color: #ffffff }
+.btn-outline-light:hover { background: #405D84; color: #ffffff; border-color: #405D84 }
+
+
+.hero .display-5 { font-weight: 800 }
+.support-pill {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font-size: .75rem; font-weight: 600;
+  color: #ffffff; background: #ffffff1F; 
+  border: 1px solid #ffffff33; 
+  border-radius: 999px; padding: .4rem .75rem;
+  backdrop-filter: blur(6px)
+}
+
+.categories-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem; 
+  padding: 3rem 2rem; 
+  justify-items: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.9rem;
+  padding: 1.5rem;
+  background-color: #405D84;
+  color: #FFFFFF;
+  text-decoration: none;
+  border: 1px solid #F0F0F0;
+  box-shadow: 0 1px 2px #E0E0E0;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  width: 100%;
+  max-width: 330px;
+  height: 180px; 
+  text-align: center;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px #D0D0D0;
+}
+
+.category-card .title {
+  font-weight: 700;
+  font-size: 1.4rem;
+  margin-bottom: 0.4rem;
+}
+
+.category-card .subtitle {
+  font-size: 0.85rem;
+  color: #9DBFE4;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 992px) {
+  .categories-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.25rem;
+    padding: 2.5rem;
+  }
+  .category-card {
+    height: 170px;
+  }
+}
+
+@media (max-width: 600px) {
+  .categories-container {
+    grid-template-columns: 1fr;
+    gap: 2 rem;
+    padding: 2rem 1rem;
+  }
+  .category-card {
+    height: 160px;
+  }
+}
+
+.fw-extrabold { font-weight: 800 }
+.py-lg-6 { padding-top: 5 rem!important; padding-bottom: 5rem!important }
